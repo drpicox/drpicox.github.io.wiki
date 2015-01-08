@@ -1,3 +1,3 @@
 This is other page.
 
-Go [Home].
+Go [[Home|Home]] or [[Home]].
